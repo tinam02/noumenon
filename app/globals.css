@@ -184,6 +184,15 @@ input[type='file'] {
   margin-bottom: 12px;
 }
 
+.notice {
+  margin: 0 12px;
+  padding: 12px;
+  border: 2px solid #c00;
+  background: #fff;
+  color: #c00;
+  font-weight: 700;
+}
+
 .spinner {
   width: 30px;
   height: 30px;

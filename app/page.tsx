@@ -11,6 +11,7 @@ export default function Page() {
   const {
     modelsReady,
     busy,
+    notice,
     hasImage,
     mode,
     blurPx,
@@ -31,7 +32,7 @@ export default function Page() {
           <div className='controls'>
             <div className='control'>
               <Label.Root className='metaLabel'>Loading</Label.Root>
-              <div>Preparing models…</div>
+              <div role='status'>{notice ?? 'Preparing models…'}</div>
             </div>
           </div>
         </div>
@@ -70,6 +71,12 @@ export default function Page() {
               </>
             )}
           </form>
+
+          {notice && (
+            <p className='notice' role='alert'>
+              {notice}
+            </p>
+          )}
 
           <CanvasStage
             canvasRef={canvasRef}
