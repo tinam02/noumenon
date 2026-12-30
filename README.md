@@ -3,7 +3,10 @@
 </p>
 
 ---
-In-browser face anonymizer with **Blur**, **Pixelate**, and **Box** modes  
+In-browser face anonymizer with **Blur**, **Pixelate**, and **Box** modes
+
+
+Ad free runs entirely in-browser, no images leave your device
 
 ### Blur
 **Crowd**
